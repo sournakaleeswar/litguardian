@@ -1,0 +1,1 @@
+# Zero external runtime dependencies — uses 100% Python 3.10+ Standard Library
