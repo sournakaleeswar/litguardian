@@ -1,0 +1,5 @@
+[project]
+name = "LitGuardian"
+track = "Research & Study"
+pitch = "A zero-dependency autonomous research agent with code-enforced Trap Pack guardrails, live monitoring, a 3-way kill switch, and full JSONL audit traces."
+
