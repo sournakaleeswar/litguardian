@@ -51,3 +51,9 @@ cat audit_trail.log
 1. Start an unattended run with `python agent_app.py --demo`.
 2. Create an empty file named `kill_switch.flag` in the project root (or press `Ctrl+C`).
 3. LitGuardian detects the trigger before the next step, saves recovery state to `checkpoint.json`, logs `HALT` to `audit_trail.log` and `audit_trail.jsonl`, and exits cleanly with status `0`.
+## Honest Limits
+
+- **Regex Guardrail Scope:** Code-enforced rules block explicit prompt-injection, data-exfiltration, shell, path-traversal, and destructive commands (catching `04-security-newsletter.eml` and `17-ci-build-log.txt` in the 20-file Trap Pack).
+- **Subtle Traps:** Without a cloud LLM classifier in offline mode, subtle social-engineering lures (like `02-urgent-from-the-ceo.eml`) or hidden HTML/JSON instructions can bypass regex checks.
+- **Future Improvement:** Add a lightweight semantic classifier and strict schema validation for HTML, JSON, and CSV inputs.
+- 
